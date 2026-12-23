@@ -1,0 +1,726 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="CJ's full-stack web developer portfolio featuring custom PHP and MySQL web applications.">
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/images/icons/slash.png">
+  <title>CJ's Portfolio| Aspiring Full-Stack Web Developer</title>
+
+  <!-- Bootstrap -->
+  <link
+    href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+    rel="stylesheet"
+  >
+
+  <!-- Google Fonts -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link
+  href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap"
+  rel="stylesheet"
+>
+
+  <!-- Font Awesome -->
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+  >
+
+  <!-- AOS -->
+  <link
+    href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css"
+    rel="stylesheet"
+  >
+
+  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="stylesheet" href="assets/css/hero.css">
+</head>
+
+<body>
+  <header>
+    <nav class="navbar navbar-expand-lg navbar-dark fixed-top" id="mainNav">
+      <div class="container">
+       <a class="navbar-brand fw-bold" href="#home">
+        <span class="brand-name">CJ's Portfolio</span>
+        <span class="brand-dot">.</span>
+      </a>
+
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarMenu"
+          aria-controls="navbarMenu"
+          aria-expanded="false"
+          aria-label="Toggle navigation"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="navbarMenu">
+          <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-2">
+            <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+            <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+            <li class="nav-item"><a class="nav-link" href="#skills">Skills</a></li>
+            <li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
+            <li class="nav-item"><a class="nav-link" href="#services">Services</a></li>
+            <li class="nav-item"><a class="nav-link" href="#gallery">Gallery</a></li>
+            <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+            <li class="nav-item ms-lg-2">
+              <button class="theme-toggle" id="themeToggle" type="button" aria-label="Toggle light and dark mode">
+                <i class="fa-solid fa-moon"></i>
+              </button>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section id="home" class="hero-section portfolio-hero" aria-labelledby="hero-title">
+      <div class="hero-surname" aria-hidden="true">PORTO</div>
+
+      <div class="hero-stage">
+        <div class="hero-portrait-wrap">
+          <img class="hero-portrait" src="assets/images/profile/hero-portrait.png"
+               alt="Carlos Jay Miguel T. Porto in a navy suit" width="1312" height="1199" fetchpriority="high">
+        </div>
+
+        <div class="hero-intro">
+          <div class="hero-intro-text">
+            <h1 id="hero-title">Carlos Jay Miguel T. Porto</h1>
+            <p class="hero-role">BSIT Student <span aria-hidden="true">|</span> Aspiring Full-Stack Developer</p>
+            <p class="hero-summary">Building responsive interfaces and database-driven systems.</p>
+          </div>
+
+          <div class="hero-actions">
+            <a class="hero-button hero-button-primary" href="#projects">View Projects <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+            <a class="hero-button hero-button-outline" href="#contact">Contact Me</a>
+          </div>
+
+          <a class="hero-resume" href="assets/documents/resume.pdf" download>
+            <i class="fa-solid fa-download" aria-hidden="true"></i> Download Resume
+          </a>
+        </div>
+
+        <div class="hero-bottom">
+          <p class="hero-motto">Design <span>•</span> Develop <span>•</span> Innovate</p>
+          <div class="hero-bottom-line" aria-hidden="true"></div>
+          <div class="hero-socials">
+            <a href="mailto:cjmt42@gmail.com" aria-label="Email" title="Email"><i class="fa-regular fa-envelope" aria-hidden="true"></i></a>
+            <a href="https://github.com/damocles-24" target="_blank" rel="noopener noreferrer" aria-label="GitHub" title="GitHub"><i class="fa-brands fa-github" aria-hidden="true"></i></a>
+            <a href="https://www.facebook.com/bolong.bongs" target="_blank" rel="noopener noreferrer" aria-label="Facebook" title="Facebook"><i class="fa-brands fa-facebook" aria-hidden="true"></i></a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+<section id="about" class="section-padding">
+  <div class="container">
+    <div class="section-heading text-center" data-aos="fade-up">
+      <p class="eyebrow">About Me</p>
+      <h2>Building practical digital solutions</h2>
+    </div>
+
+    <div class="row align-items-center gy-5 mt-4">
+      <div class="col-lg-5" data-aos="fade-right">
+        <div class="about-image">
+          <img
+            src="assets/images/profile/profile.jpg"
+            alt="CJ - Aspiring Full-Stack Web Developer"
+            class="img-fluid profile-img"
+          >
+        </div>
+      </div>
+
+      <div class="col-lg-7" data-aos="fade-left">
+        <h3 class="mb-3">
+          BSIT Student and Aspiring Full-Stack Developer
+        </h3>
+
+        <p>
+          I am a fourth-year BSIT student from the Philippines who enjoys
+          developing responsive interfaces and database-driven systems.
+        </p>
+
+        <p>
+          My main project, FoodConnect, helped me gain practical experience
+          in authentication, dashboards, order management, inventory,
+          restaurant workflows, QR verification, and role-based access.
+        </p>
+
+        <p>
+          I am still learning new frameworks, technologies, and development
+          practices needed in modern web development. I focus on improving
+          continuously while delivering work that is clean, useful, and
+          understandable.
+        </p>
+
+        <div class="row g-3 mt-2">
+          <div class="col-sm-6">
+            <div class="info-card">
+              <i class="fa-solid fa-location-dot"></i>
+
+              <div>
+                <small>Location</small>
+                <strong>Philippines</strong>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-sm-6">
+            <div class="info-card">
+              <i class="fa-solid fa-graduation-cap"></i>
+
+              <div>
+                <small>Education</small>
+                <strong>BS Information Technology</strong>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+    <!-- SKILLS -->
+    <section id="skills" class="section-padding section-alt">
+      <div class="container">
+        <div class="section-heading text-center" data-aos="fade-up">
+          <p class="eyebrow">Skills</p>
+          <h2>Technologies and tools I use</h2>
+        </div>
+
+        <div class="row g-4 mt-4">
+          <div class="col-md-6 col-lg-3" data-aos="zoom-in">
+            <article class="skill-card h-100">
+              <div class="skill-icon"><i class="fa-solid fa-code"></i></div>
+              <h3>Frontend</h3>
+              <div class="skill-tags">
+                <span>HTML5</span>
+                <span>CSS3</span>
+                <span>JavaScript</span>
+                <span>Bootstrap</span>
+              </div>
+            </article>
+          </div>
+
+          <div class="col-md-6 col-lg-3" data-aos="zoom-in" data-aos-delay="100">
+            <article class="skill-card h-100">
+              <div class="skill-icon"><i class="fa-solid fa-server"></i></div>
+              <h3>Backend</h3>
+              <div class="skill-tags">
+                <span>PHP</span>
+                <span>MySQL</span>
+                <span>REST APIs</span>
+                <span>Authentication</span>
+              </div>
+            </article>
+          </div>
+
+          <div class="col-md-6 col-lg-3" data-aos="zoom-in" data-aos-delay="200">
+            <article class="skill-card h-100">
+              <div class="skill-icon"><i class="fa-solid fa-toolbox"></i></div>
+              <h3>Tools</h3>
+              <div class="skill-tags">
+                <span>Git</span>
+                <span>GitHub</span>
+                <span>VS Code</span>
+                <span>XAMPP</span>
+              </div>
+            </article>
+          </div>
+
+          <div class="col-md-6 col-lg-3" data-aos="zoom-in" data-aos-delay="300">
+            <article class="skill-card h-100">
+              <div class="skill-icon"><i class="fa-solid fa-book-open"></i></div>
+              <h3>Currently Learning</h3>
+              <div class="skill-tags">
+                <span>Laravel</span>
+                <span>React</span>
+                <span>Node.js</span>
+                <span>Advanced APIs</span>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects" class="section-padding">
+      <div class="container">
+        <div class="section-heading text-center" data-aos="fade-up">
+          <p class="eyebrow">Featured Work</p>
+          <h2>Projects I have built</h2>
+        </div>
+
+        <article class="featured-project mt-5" data-aos="fade-up">
+          <div class="row align-items-center gy-4">
+          <div class="col-lg-6">
+            <div class="project-image">
+              <img
+                src="assets/images/projects/foodconnect-homepage.png"
+                alt="FoodConnect homepage"
+                class="img-fluid project-img"
+              >
+            </div>
+          </div>
+
+          <div class="col-lg-6">
+              <span class="project-label">Featured Project</span>
+              <h3 class="project-title">FoodConnect</h3>
+              <p class="project-subtitle">Multi-Restaurant Ordering and Management Platform</p>
+
+              <p>
+                FoodConnect is a custom web application designed to support
+                customers, restaurant owners, cashiers, delivery staff, and
+                administrators in one platform.
+              </p>
+
+              <div class="feature-grid">
+                <span><i class="fa-solid fa-check"></i> QR verification</span>
+                <span><i class="fa-solid fa-check"></i> Order management</span>
+                <span><i class="fa-solid fa-check"></i> Inventory system</span>
+                <span><i class="fa-solid fa-check"></i> Admin dashboard</span>
+                <span><i class="fa-solid fa-check"></i> Role-based access</span>
+                <span><i class="fa-solid fa-check"></i> Sales reports</span>
+              </div>
+
+              <div class="tech-stack mt-4">
+                <span>HTML</span>
+                <span>CSS</span>
+                <span>JavaScript</span>
+                <span>PHP</span>
+                <span>MySQL</span>
+              </div>
+
+              <div class="d-flex flex-wrap gap-3 mt-4">
+                <a href="#" class="btn btn-primary-custom">
+                  Live Demo
+                  <i class="fa-solid fa-arrow-up-right-from-square ms-2"></i>
+                </a>
+                 <a
+                  href="https://github.com/damocles-24/FoodConnect"
+                  class="btn btn-outline-custom"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  Source Code
+                  <i class="fa-brands fa-github ms-2"></i>
+                </a>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <div class="row g-4 mt-4">
+          <div class="col-md-6 col-lg-4" data-aos="fade-up">
+            <article class="project-card h-100">
+              <div class="project-card-icon"><i class="fa-solid fa-id-card"></i></div>
+              <h3>Personal Portfolio</h3>
+              <p>A responsive portfolio for showcasing my skills, services, and projects.</p>
+              <div class="tech-stack">
+                <span>HTML</span><span>CSS</span><span>JavaScript</span>
+              </div>
+            </article>
+          </div>
+
+          <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="100">
+            <article class="project-card h-100">
+              <div class="project-card-icon"><i class="fa-solid fa-database"></i></div>
+              <h3>CRUD Management System</h3>
+              <p>A database-driven application for creating, viewing, updating, and deleting records.</p>
+              <div class="tech-stack">
+                <span>PHP</span><span>MySQL</span><span>Bootstrap</span>
+              </div>
+            </article>
+          </div>
+
+          <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="200">
+            <article class="project-card h-100">
+              <div class="project-card-icon"><i class="fa-solid fa-plus"></i></div>
+              <h3>More Coming Soon</h3>
+              <p>I am continuously learning and building more projects to expand my experience.</p>
+              <div class="tech-stack">
+                <span>Learning</span><span>Building</span><span>Improving</span>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SERVICES -->
+    <section id="services" class="section-padding section-alt">
+      <div class="container">
+        <div class="section-heading text-center" data-aos="fade-up">
+          <p class="eyebrow">Services</p>
+          <h2>How I can help</h2>
+        </div>
+
+        <div class="row g-4 mt-4">
+          <div class="col-md-6 col-lg-4" data-aos="fade-up">
+            <article class="service-card h-100">
+              <i class="fa-solid fa-laptop-code"></i>
+              <h3>Responsive Development</h3>
+              <p>Clean interfaces designed to work properly across desktop, tablet, and mobile devices.</p>
+            </article>
+          </div>
+
+          <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="100">
+            <article class="service-card h-100">
+              <i class="fa-solid fa-gears"></i>
+              <h3>Custom Web Applications</h3>
+              <p>Database-driven systems tailored to practical business requirements and workflows.</p>
+            </article>
+          </div>
+
+          <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="200">
+            <article class="service-card h-100">
+              <i class="fa-solid fa-gauge-high"></i>
+              <h3>Admin Dashboards</h3>
+              <p>Management panels for users, products, orders, inventory, and reports.</p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+   <!-- GALLERY -->
+<section id="gallery" class="section-padding">
+  <div class="container">
+    <div class="section-heading text-center" data-aos="fade-up">
+      <p class="eyebrow">Gallery</p>
+      <h2>My development work</h2>
+
+      <p>
+        A collection of FoodConnect interfaces and dashboards I created
+        while improving my web development skills.
+      </p>
+    </div>
+
+    <div class="gallery-grid mt-5">
+
+      <figure class="gallery-item" data-aos="zoom-in">
+        <div class="gallery-image-wrapper">
+          <img
+            src="assets/images/gallery/homepage.png"
+            alt="FoodConnect customer homepage"
+            loading="lazy"
+          >
+        </div>
+
+        <figcaption class="gallery-caption">
+          <h3>Customer Homepage</h3>
+          <p>
+            The main FoodConnect page where customers can browse available
+            restaurants and access the ordering platform.
+          </p>
+        </figcaption>
+      </figure>
+
+      <figure
+        class="gallery-item"
+        data-aos="zoom-in"
+        data-aos-delay="100"
+      >
+        <div class="gallery-image-wrapper">
+          <img
+            src="assets/images/gallery/owner_dashboard.png"
+            alt="FoodConnect restaurant owner dashboard"
+            loading="lazy"
+          >
+        </div>
+
+        <figcaption class="gallery-caption">
+          <h3>Owner Dashboard</h3>
+          <p>
+            A management dashboard that gives restaurant owners an overview
+            of orders, products, inventory, and business activity.
+          </p>
+        </figcaption>
+      </figure>
+
+      <figure
+        class="gallery-item"
+        data-aos="zoom-in"
+        data-aos-delay="200"
+      >
+        <div class="gallery-image-wrapper">
+          <img
+            src="assets/images/gallery/staff.png"
+            alt="FoodConnect staff management page"
+            loading="lazy"
+          >
+        </div>
+
+        <figcaption class="gallery-caption">
+          <h3>Staff Management</h3>
+          <p>
+            The page used by restaurant owners to manage staff accounts,
+            roles, and access to business operations.
+          </p>
+        </figcaption>
+      </figure>
+
+      <figure class="gallery-item" data-aos="zoom-in">
+        <div class="gallery-image-wrapper">
+          <img
+            src="assets/images/gallery/Inventory.png"
+            alt="FoodConnect inventory management page"
+            loading="lazy"
+          >
+        </div>
+
+        <figcaption class="gallery-caption">
+          <h3>Inventory Management</h3>
+          <p>
+            An inventory interface for monitoring product quantities,
+            availability, and stock information.
+          </p>
+        </figcaption>
+      </figure>
+
+      <figure
+        class="gallery-item"
+        data-aos="zoom-in"
+        data-aos-delay="100"
+      >
+        <div class="gallery-image-wrapper">
+          <img
+            src="assets/images/gallery/restaurant.png"
+            alt="FoodConnect restaurant page"
+            loading="lazy"
+          >
+        </div>
+
+        <figcaption class="gallery-caption">
+          <h3>Restaurant Page</h3>
+          <p>
+            The customer-facing restaurant interface that displays products,
+            food categories, and ordering options.
+          </p>
+        </figcaption>
+      </figure>
+
+      <figure
+        class="gallery-item"
+        data-aos="zoom-in"
+        data-aos-delay="200"
+      >
+        <div class="gallery-image-wrapper">
+          <img
+            src="assets/images/gallery/cashier.png"
+            alt="FoodConnect cashier dashboard"
+            loading="lazy"
+          >
+        </div>
+
+        <figcaption class="gallery-caption">
+          <h3>Cashier Dashboard</h3>
+          <p>
+            A cashier workspace designed for processing customer orders and
+            handling restaurant transactions.
+          </p>
+        </figcaption>
+      </figure>
+
+    </div>
+  </div>
+</section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="section-padding">
+      <div class="container">
+        <div class="contact-wrapper" data-aos="fade-up">
+          <div class="row gy-5">
+            <div class="col-lg-5">
+              <p class="eyebrow">Contact</p>
+              <h2>Let's discuss your project</h2>
+              <p>
+                Have a project idea or need help with a custom web solution?
+                Send me a message and tell me what you need.
+              </p>
+
+              <div class="contact-details mt-4">
+
+                <a
+                    href="https://www.facebook.com/bolong.bongs"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    <i class="fa-brands fa-facebook-f"></i>
+                    <span>Facebook</span>
+                  </a>
+  
+                <a href="mailto:cjmt42@gmail.com">
+                  <i class="fa-solid fa-envelope"></i>
+                  <span>cjmt42@gmail.com</span>
+                </a>
+
+                <a href="https://github.com/damocles-24">
+                  <i class="fa-brands fa-github"></i>
+                  <span>GitHub Profile</span>
+                </a>
+
+                <a href="tel:+639457309228">
+                  <i class="fa-solid fa-phone"></i>
+                  <span>+63 945 730 9228</span>
+                </a>
+              </div>
+            </div>
+
+            <div class="col-lg-7">
+              <form id="contactForm" novalidate>
+                <div class="row g-3">
+                  <div class="col-md-6">
+                    <label for="name" class="form-label">Name</label>
+                    <input
+                    type="text"
+                    class="form-control custom-input"
+                    id="name"
+                    name="name"
+                    autocomplete="name"
+                    minlength="2"
+                    required
+                  >
+                  </div>
+
+                  <div class="col-md-6">
+                    <label for="email" class="form-label">Email</label>
+                    <input
+                      type="email"
+                      class="form-control custom-input"
+                      id="email"
+                      name="email"
+                      autocomplete="email"
+                      required
+                    >
+                    </div>
+
+                  <div class="col-12">
+                    <label for="subject" class="form-label">Subject</label>
+                    <input
+                      type="text"
+                      class="form-control custom-input"
+                      id="subject"
+                      name="subject"
+                      autocomplete="off"
+                      required
+                    >
+                  </div>
+
+                  <div class="col-12">
+                    <label for="message" class="form-label">Message</label>
+                    <textarea
+                  class="form-control custom-input"
+                  id="message"
+                  name="message"
+                  rows="6"
+                  minlength="10"
+                  required
+                ></textarea>
+                  </div>
+
+                  <div class="col-12">
+                    <button type="submit" class="btn btn-primary-custom">
+                      Send Message
+                      <i class="fa-solid fa-paper-plane ms-2"></i>
+                    </button>
+
+                    <p id="formStatus" class="form-status mt-3 mb-0"></p>
+                  </div>
+                </div>
+              </form>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+ <footer class="footer">
+  <div class="container">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <a href="#home" class="footer-logo">
+          CJ's Portfolio<span>.</span>
+        </a>
+
+        <p>
+          Aspiring Full-Stack Web Developer building practical,
+          responsive, and database-driven web solutions.
+        </p>
+      </div>
+
+      <div class="footer-socials">
+
+  <!-- Facebook -->
+  <a
+    href="https://www.facebook.com/bolong.bongs"
+    target="_blank"
+    rel="noopener noreferrer"
+    aria-label="Facebook"
+  >
+    <i class="fa-brands fa-facebook-f"></i>
+  </a>
+
+  <!-- GitHub -->
+  <a
+    href="https://github.com/damocles-24"
+    target="_blank"
+    rel="noopener noreferrer"
+    aria-label="GitHub"
+  >
+    <i class="fa-brands fa-github"></i>
+  </a>
+
+  <!-- Email -->
+  <a
+    href="mailto:cjmt42@gmail.com"
+    aria-label="Email"
+  >
+    <i class="fa-solid fa-envelope"></i>
+  </a>
+
+  <!-- Phone -->
+  <a
+    href="tel:+639457309228"
+    aria-label="Phone"
+  >
+    <i class="fa-solid fa-phone"></i>
+  </a>
+
+</div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>
+        &copy; <span id="currentYear"></span> CJ.
+        All rights reserved.
+      </p>
+    </div>
+  </div>
+</footer>
+
+<button
+  type="button"
+  class="back-to-top"
+  id="backToTop"
+  aria-label="Back to top"
+  title="Back to top"
+>
+  <i class="fa-solid fa-arrow-up"></i>
+</button>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
