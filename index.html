@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="description" content="CJ's full-stack web developer portfolio featuring custom PHP and MySQL web applications.">
   <link rel="icon" type="image/png" sizes="32x32" href="assets/images/icons/slash.png">
-  <title>CJ's Portfolio| Aspiring Full-Stack Web Developer</title>
+  <title>CJ's Portfolio| Full-Stack Web Developer</title>
 
   <!-- Bootstrap -->
   <link
@@ -66,7 +66,6 @@
             <li class="nav-item"><a class="nav-link" href="#skills">Skills</a></li>
             <li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
             <li class="nav-item"><a class="nav-link" href="#services">Services</a></li>
-            <li class="nav-item"><a class="nav-link" href="#gallery">Gallery</a></li>
             <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
             <li class="nav-item ms-lg-2">
               <button class="theme-toggle" id="themeToggle" type="button" aria-label="Toggle light and dark mode">
@@ -92,7 +91,7 @@
         <div class="hero-intro">
           <div class="hero-intro-text">
             <h1 id="hero-title">Carlos Jay Miguel T. Porto</h1>
-            <p class="hero-role">BSIT Student <span aria-hidden="true">|</span> Aspiring Full-Stack Developer</p>
+            <p class="hero-role">BSIT Student <span aria-hidden="true">|</span> Full-Stack Web Developer</p>
             <p class="hero-summary">Building responsive interfaces and database-driven systems.</p>
           </div>
 
@@ -131,7 +130,7 @@
         <div class="about-image">
           <img
             src="assets/images/profile/profile.jpg"
-            alt="CJ - Aspiring Full-Stack Web Developer"
+            alt="CJ - Full-Stack Web Developer"
             class="img-fluid profile-img"
           >
         </div>
@@ -139,7 +138,7 @@
 
       <div class="col-lg-7" data-aos="fade-left">
         <h3 class="mb-3">
-          BSIT Student and Aspiring Full-Stack Developer
+          BSIT Student and Full-Stack Web Developer
         </h3>
 
         <p>
@@ -154,10 +153,7 @@
         </p>
 
         <p>
-          I am still learning new frameworks, technologies, and development
-          practices needed in modern web development. I focus on improving
-          continuously while delivering work that is clean, useful, and
-          understandable.
+          I focus on building clean, practical, and database-driven web applications, and I am currently expanding my stack into Laravel, React, and Node.js.
         </p>
 
         <div class="row g-3 mt-2">
@@ -263,12 +259,38 @@
         <article class="featured-project mt-5" data-aos="fade-up">
           <div class="row align-items-center gy-4">
           <div class="col-lg-6">
-            <div class="project-image">
-              <img
-                src="assets/images/projects/foodconnect-homepage.png"
-                alt="FoodConnect homepage"
-                class="img-fluid project-img"
-              >
+            <div id="foodconnectCarousel" class="project-image carousel slide" data-bs-ride="carousel" role="region" aria-label="FoodConnect screenshots">
+              <div class="carousel-inner">
+                <div class="carousel-item active">
+                  <img src="assets/images/projects/foodconnect-homepage.png" alt="FoodConnect Homepage" class="img-fluid project-img">
+                </div>
+                <div class="carousel-item">
+                  <img src="assets/images/gallery/homepage.png" alt="Customer Homepage" class="img-fluid project-img">
+                </div>
+                <div class="carousel-item">
+                  <img src="assets/images/gallery/owner_dashboard.png" alt="Owner Dashboard" class="img-fluid project-img">
+                </div>
+                <div class="carousel-item">
+                  <img src="assets/images/gallery/staff.png" alt="Staff Management" class="img-fluid project-img">
+                </div>
+                <div class="carousel-item">
+                  <img src="assets/images/gallery/Inventory.png" alt="Inventory Management" class="img-fluid project-img">
+                </div>
+                <div class="carousel-item">
+                  <img src="assets/images/gallery/restaurant.png" alt="Restaurant Page" class="img-fluid project-img">
+                </div>
+                <div class="carousel-item">
+                  <img src="assets/images/gallery/cashier.png" alt="Cashier Dashboard" class="img-fluid project-img">
+                </div>
+              </div>
+              <button class="carousel-control-prev" type="button" data-bs-target="#foodconnectCarousel" data-bs-slide="prev">
+                <span class="carousel-control-prev-icon bg-dark rounded-circle" aria-hidden="true"></span>
+                <span class="visually-hidden">Previous</span>
+              </button>
+              <button class="carousel-control-next" type="button" data-bs-target="#foodconnectCarousel" data-bs-slide="next">
+                <span class="carousel-control-next-icon bg-dark rounded-circle" aria-hidden="true"></span>
+                <span class="visually-hidden">Next</span>
+              </button>
             </div>
           </div>
 
@@ -282,6 +304,8 @@
                 customers, restaurant owners, cashiers, delivery staff, and
                 administrators in one platform.
               </p>
+
+              <p>Built role-based access control and real-time order/inventory tracking across 5 user roles.</p>
 
               <div class="feature-grid">
                 <span><i class="fa-solid fa-check"></i> QR verification</span>
@@ -298,13 +322,12 @@
                 <span>JavaScript</span>
                 <span>PHP</span>
                 <span>MySQL</span>
+                <span>PayMongo</span>
+                <span>Leaflet</span>
+                <span>Firebase</span>
               </div>
 
               <div class="d-flex flex-wrap gap-3 mt-4">
-                <a href="#" class="btn btn-primary-custom">
-                  Live Demo
-                  <i class="fa-solid fa-arrow-up-right-from-square ms-2"></i>
-                </a>
                  <a
                   href="https://github.com/damocles-24/FoodConnect"
                   class="btn btn-outline-custom"
@@ -344,11 +367,15 @@
 
           <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="200">
             <article class="project-card h-100">
-              <div class="project-card-icon"><i class="fa-solid fa-plus"></i></div>
-              <h3>More Coming Soon</h3>
-              <p>I am continuously learning and building more projects to expand my experience.</p>
+              <div class="project-card-icon"><i class="fa-solid fa-cart-shopping"></i></div>
+              <h3>E-Commerce Web Platform</h3>
+              <p>Full-stack online storefront featuring product filtering, shopping cart management, user authentication, and an admin inventory dashboard.</p>
               <div class="tech-stack">
-                <span>Learning</span><span>Building</span><span>Improving</span>
+                <span>Python</span><span>Flask</span><span>Jinja</span><span>MySQL</span><span>HTML/CSS</span>
+              </div>
+              <div class="d-flex flex-wrap gap-3 mt-4">
+                <a href="https://carlos-shop.vercel.app/" class="btn btn-primary-custom" target="_blank" rel="noopener noreferrer">Live Demo</a>
+                <a href="https://github.com/damocles-24" class="btn btn-outline-custom" target="_blank" rel="noopener noreferrer">Source Code</a>
               </div>
             </article>
           </div>
@@ -392,149 +419,6 @@
       </div>
     </section>
 
-   <!-- GALLERY -->
-<section id="gallery" class="section-padding">
-  <div class="container">
-    <div class="section-heading text-center" data-aos="fade-up">
-      <p class="eyebrow">Gallery</p>
-      <h2>My development work</h2>
-
-      <p>
-        A collection of FoodConnect interfaces and dashboards I created
-        while improving my web development skills.
-      </p>
-    </div>
-
-    <div class="gallery-grid mt-5">
-
-      <figure class="gallery-item" data-aos="zoom-in">
-        <div class="gallery-image-wrapper">
-          <img
-            src="assets/images/gallery/homepage.png"
-            alt="FoodConnect customer homepage"
-            loading="lazy"
-          >
-        </div>
-
-        <figcaption class="gallery-caption">
-          <h3>Customer Homepage</h3>
-          <p>
-            The main FoodConnect page where customers can browse available
-            restaurants and access the ordering platform.
-          </p>
-        </figcaption>
-      </figure>
-
-      <figure
-        class="gallery-item"
-        data-aos="zoom-in"
-        data-aos-delay="100"
-      >
-        <div class="gallery-image-wrapper">
-          <img
-            src="assets/images/gallery/owner_dashboard.png"
-            alt="FoodConnect restaurant owner dashboard"
-            loading="lazy"
-          >
-        </div>
-
-        <figcaption class="gallery-caption">
-          <h3>Owner Dashboard</h3>
-          <p>
-            A management dashboard that gives restaurant owners an overview
-            of orders, products, inventory, and business activity.
-          </p>
-        </figcaption>
-      </figure>
-
-      <figure
-        class="gallery-item"
-        data-aos="zoom-in"
-        data-aos-delay="200"
-      >
-        <div class="gallery-image-wrapper">
-          <img
-            src="assets/images/gallery/staff.png"
-            alt="FoodConnect staff management page"
-            loading="lazy"
-          >
-        </div>
-
-        <figcaption class="gallery-caption">
-          <h3>Staff Management</h3>
-          <p>
-            The page used by restaurant owners to manage staff accounts,
-            roles, and access to business operations.
-          </p>
-        </figcaption>
-      </figure>
-
-      <figure class="gallery-item" data-aos="zoom-in">
-        <div class="gallery-image-wrapper">
-          <img
-            src="assets/images/gallery/Inventory.png"
-            alt="FoodConnect inventory management page"
-            loading="lazy"
-          >
-        </div>
-
-        <figcaption class="gallery-caption">
-          <h3>Inventory Management</h3>
-          <p>
-            An inventory interface for monitoring product quantities,
-            availability, and stock information.
-          </p>
-        </figcaption>
-      </figure>
-
-      <figure
-        class="gallery-item"
-        data-aos="zoom-in"
-        data-aos-delay="100"
-      >
-        <div class="gallery-image-wrapper">
-          <img
-            src="assets/images/gallery/restaurant.png"
-            alt="FoodConnect restaurant page"
-            loading="lazy"
-          >
-        </div>
-
-        <figcaption class="gallery-caption">
-          <h3>Restaurant Page</h3>
-          <p>
-            The customer-facing restaurant interface that displays products,
-            food categories, and ordering options.
-          </p>
-        </figcaption>
-      </figure>
-
-      <figure
-        class="gallery-item"
-        data-aos="zoom-in"
-        data-aos-delay="200"
-      >
-        <div class="gallery-image-wrapper">
-          <img
-            src="assets/images/gallery/cashier.png"
-            alt="FoodConnect cashier dashboard"
-            loading="lazy"
-          >
-        </div>
-
-        <figcaption class="gallery-caption">
-          <h3>Cashier Dashboard</h3>
-          <p>
-            A cashier workspace designed for processing customer orders and
-            handling restaurant transactions.
-          </p>
-        </figcaption>
-      </figure>
-
-    </div>
-  </div>
-</section>
-
     <!-- CONTACT -->
     <section id="contact" class="section-padding">
       <div class="container">
@@ -564,7 +448,7 @@
                   <span>cjmt42@gmail.com</span>
                 </a>
 
-                <a href="https://github.com/damocles-24">
+                <a href="https://github.com/damocles-24" target="_blank" rel="noopener noreferrer">
                   <i class="fa-brands fa-github"></i>
                   <span>GitHub Profile</span>
                 </a>
@@ -654,7 +538,7 @@
         </a>
 
         <p>
-          Aspiring Full-Stack Web Developer building practical,
+          Full-Stack Web Developer building practical,
           responsive, and database-driven web solutions.
         </p>
       </div>
